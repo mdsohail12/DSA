@@ -6,6 +6,20 @@
     "configurations": [
         {
             "type": "java",
+            "name": "yad",
+            "request": "launch",
+            "mainClass": "Dubai.yad",
+            "projectName": "sohail_2971c1a5"
+        },
+        {
+            "type": "java",
+            "name": "Add",
+            "request": "launch",
+            "mainClass": "Dubai.Add",
+            "projectName": "sohail_2971c1a5"
+        },
+        {
+            "type": "java",
             "name": "xx",
             "request": "launch",
             "mainClass": "Dubai.xx",

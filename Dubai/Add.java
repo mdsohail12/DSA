@@ -1,6 +1,6 @@
 package Dubai;
 
-import java.util.Arrays;
+// import java.util.Arrays;
 import java.util.Scanner;
 
 // import javax.sound.sampled.SourceDataLine;
@@ -731,6 +731,16 @@ public class Add {
 
 
 
-// System.out.println("Nothing you have wrote in java console ok");2
+// System.out.println("Nothing you have wrote in java console ok");
+
+int n=sc.nextInt();
+int sum=0;
+while (n!=0) {
+    int tempt=n%10;
+    sum=sum+tempt;
+    n=n/10;
+
+}
+System.out.println(sum);
         sc.close();
 }}
