@@ -7,10 +7,15 @@ public class yad {
         System.out.println("print 1 to 10");
         Scanner sc=new Scanner(System.in);
         int n=sc.nextInt();
-        while (n<=10) {
-            System.out.println(n);
-            n++;
+        // while (n<=10) {
+        //     System.out.println(n);
+        //     n++;
             
+        // }
+
+        while(n>=1){
+            System.out.println(n);
+            n--;
         }
         
     }
