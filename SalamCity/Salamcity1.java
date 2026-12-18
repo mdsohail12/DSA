@@ -13,9 +13,18 @@ public class Salamcity1 {
         // int age=sc.nextInt();
         // System.out.println(age);
         // Q3. Add two numbers and print the result.
+        // int a=sc.nextInt();
+        // int b=sc.nextInt();
+        // System.out.println(a+b);
+        // Q4. Swap two numbers using a third variable.
         int a=sc.nextInt();
         int b=sc.nextInt();
-        System.out.println(a+b);
+        System.out.println("Before Swapping a is "+a+" and b is "+b);
+        a=a+b;
+        b=a-b;
+        a=a-b;
+        System.out.println("After Swapping a is "+a+" and b is "+b);
+
 
 
 
@@ -25,7 +34,7 @@ public class Salamcity1 {
 
 
 
-// Q4. Swap two numbers using a third variable.
+
 
 
     }
