@@ -10,8 +10,12 @@ public class Salamcity1 {
         // String name=sc.nextLine();
         // System.out.println(name);
         // Q2. Store your age in a variable and print it.
-        int age=sc.nextInt();
-        System.out.println(age);
+        // int age=sc.nextInt();
+        // System.out.println(age);
+        // Q3. Add two numbers and print the result.
+        int a=sc.nextInt();
+        int b=sc.nextInt();
+        System.out.println(a+b);
 
 
 
@@ -20,7 +24,7 @@ public class Salamcity1 {
 
 
 
-// Q3. Add two numbers and print the result.
+
 // Q4. Swap two numbers using a third variable.
 
 
