@@ -6,6 +6,13 @@
     "configurations": [
         {
             "type": "java",
+            "name": "Salamcity1",
+            "request": "launch",
+            "mainClass": "SalamCity.Salamcity1",
+            "projectName": "sohail_2971c1a5"
+        },
+        {
+            "type": "java",
             "name": "yad",
             "request": "launch",
             "mainClass": "Dubai.yad",
