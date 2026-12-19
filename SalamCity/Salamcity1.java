@@ -38,18 +38,39 @@ public class Salamcity1 {
         // }
         // int c=a%b;
        // Q7. Find the remainder of two numbers using the modulus (%) operator.
-
         // System.out.println("the two no. of reminder is "+a%b);
-        System.out.println("Enter principat amount jo  maine diya ");
-         double p=sc.nextDouble();
-        System.out.println("Enter rate amount jo  maine bola 5% per year ");
-         double r=sc.nextDouble();
-        System.out.println("Enter time in years/month ");
-         double t=sc.nextDouble();
-         double si=(p*r*t)/100;
-         double total=p+si;
-        System.out.println("Simple Interest: " + si);
-        System.out.println("Total Amount: " + total);
+        // Q8. Calculate simple interest using formula.
+        // System.out.println("Enter principat amount jo  maine diya ");
+        //  double p=sc.nextDouble();
+        // System.out.println("Enter rate amount jo  maine bola 5% per year ");
+        //  double r=sc.nextDouble();
+        // System.out.println("Enter time in years/month ");
+        //  double t=sc.nextDouble();
+        //  double si=(p*r*t)/100;
+        //  double total=p+si;
+        // System.out.println("Simple Interest: " + si);
+        // System.out.println("Total Amount: " + total);
+             //         3. If-Else Statements
+// Q9. Check whether a number is positive, negative, or zero.
+int n=sc.nextInt();
+if(n>0){
+    System.out.println("number is positive");
+}
+else if(n<0){
+    System.out.println("number is negative");
+}else System.out.println("number is 0");
+// Q10. Find the largest among two numbers.
+// Q11. Find the largest among three numbers.
+// Q12. Check if a person is eligible to vote.
+// Q13. Check whether a year is a leap year or not.
+// 4. Loops
+// Q14. Print numbers from 1 to 10.
+// Q15. Print numbers from 10 to 1.
+// Q16. Find the sum of first N natural numbers.
+// Q17. Print multiplication table of a number.
+// Q18. Find factorial of a number.
+// Q19. Reverse a given number.
+// Q20. Count the number of digits in a number.
 
 
 
@@ -57,7 +78,10 @@ public class Salamcity1 {
 
 
 
-// Q8. Calculate simple interest using formula.
+
+
+
+
 
 
 
