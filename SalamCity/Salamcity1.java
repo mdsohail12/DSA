@@ -26,20 +26,18 @@ public class Salamcity1 {
         // System.out.println("After Swapping a is "+a+" and b is "+b);
 //         Q5. Find the sum, difference, product, and quotient of two numbers.
         int a=sc.nextInt();
-        // int b=sc.nextInt();
+        int b=sc.nextInt();
         // System.out.println("the two no. of sum is "+(a+b)+" \nthe two numbers of diff is "+(a-b));
         // System.out.println("Answer: " + a * b+"\n the quotient of two no. "+a%b);
-        if(a%2==0){
-            System.out.println("the number is even no. "+a);
-        }
-        else{
-            System.out.println("the no. is odd "+a);
-        }
+        // if(a%2==0){
+        //     System.out.println("the number is even no. "+a);
+        // }
+        // else{
+        //     System.out.println("the no. is odd "+a);
+        // }
+        // int c=a%b;
+        System.out.println("the two no. of reminder is "+a%b);
 
-
-
-        
-        
 
 
 
