@@ -24,20 +24,27 @@ public class Salamcity1 {
         // b=a-b;
         // a=a-b;
         // System.out.println("After Swapping a is "+a+" and b is "+b);
-        int a=sc.nextInt();
-        int b=sc.nextInt();
-        System.out.println("the two no. of sum is "+(a+b)+" \nthe two numbers of diff is "+(a-b));
-        System.out.println("Answer: " + a * b+"\n the quotient of two no. "+a%b);
-
-        
-        
-        
-
-
-
-
-
 //         Q5. Find the sum, difference, product, and quotient of two numbers.
+        int a=sc.nextInt();
+        // int b=sc.nextInt();
+        // System.out.println("the two no. of sum is "+(a+b)+" \nthe two numbers of diff is "+(a-b));
+        // System.out.println("Answer: " + a * b+"\n the quotient of two no. "+a%b);
+        if(a%2==0){
+            System.out.println("the number is even no. "+a);
+        }
+        else{
+            System.out.println("the no. is odd "+a);
+        }
+
+
+
+        
+        
+
+
+
+
+
 // Q6. Check whether a number is odd or even.
 // Q7. Find the remainder of two numbers using the modulus (%) operator.
 // Q8. Calculate simple interest using formula.
