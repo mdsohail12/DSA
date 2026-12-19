@@ -69,15 +69,24 @@ public class Salamcity1 {
 // }else System.out.println("number is 0");
 
 // Q10. Find the largest among two numbers.
+        // int a=sc.nextInt();
+        // int b=sc.nextInt();
+        // if(a>b){
+        //     System.out.println("a is big");
+        // }else if(b>a){
+        //     System.out.println("b is big");
+        // }
+        // else System.out.println("both are equal");
+
+// Q11. Find the largest among three numbers.
         int a=sc.nextInt();
         int b=sc.nextInt();
-        if(a>b){
+        int c=sc.nextInt();
+        if(a>=b && a>=c){
             System.out.println("a is big");
-        }else if(b>a){
+        }else if(b>=a && b>=c){
             System.out.println("b is big");
-        }
-        else System.out.println("both are equal");
-// Q11. Find the largest among three numbers.
+        }else System.out.println("c is big");
 // Q12. Check if a person is eligible to vote.
 // Q13. Check whether a year is a leap year or not.
 // 4. Loops
