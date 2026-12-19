@@ -25,10 +25,11 @@ public class Salamcity1 {
         // a=a-b;
         // System.out.println("After Swapping a is "+a+" and b is "+b);
 //         Q5. Find the sum, difference, product, and quotient of two numbers.
-        int a=sc.nextInt();
-        int b=sc.nextInt();
+        // int a=sc.nextInt();
+        // int b=sc.nextInt();
         // System.out.println("the two no. of sum is "+(a+b)+" \nthe two numbers of diff is "+(a-b));
         // System.out.println("Answer: " + a * b+"\n the quotient of two no. "+a%b);
+       // Q6. Check whether a number is odd or even.
         // if(a%2==0){
         //     System.out.println("the number is even no. "+a);
         // }
@@ -36,15 +37,26 @@ public class Salamcity1 {
         //     System.out.println("the no. is odd "+a);
         // }
         // int c=a%b;
-        System.out.println("the two no. of reminder is "+a%b);
+       // Q7. Find the remainder of two numbers using the modulus (%) operator.
+
+        // System.out.println("the two no. of reminder is "+a%b);
+        System.out.println("Enter principat amount jo  maine diya ");
+         double p=sc.nextDouble();
+        System.out.println("Enter rate amount jo  maine bola 5% per year ");
+         double r=sc.nextDouble();
+        System.out.println("Enter time in years/month ");
+         double t=sc.nextDouble();
+         double si=(p*r*t)/100;
+         double total=p+si;
+        System.out.println("Simple Interest: " + si);
+        System.out.println("Total Amount: " + total);
 
 
 
 
 
 
-// Q6. Check whether a number is odd or even.
-// Q7. Find the remainder of two numbers using the modulus (%) operator.
+
 // Q8. Calculate simple interest using formula.
 
 
