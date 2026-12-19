@@ -73,8 +73,10 @@ public class Salamcity1 {
         int b=sc.nextInt();
         if(a>b){
             System.out.println("a is big");
+        }else if(b>a){
+            System.out.println("b is big");
         }
-        else System.out.println("b is big");
+        else System.out.println("both are equal");
 // Q11. Find the largest among three numbers.
 // Q12. Check if a person is eligible to vote.
 // Q13. Check whether a year is a leap year or not.
