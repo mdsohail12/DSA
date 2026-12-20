@@ -127,15 +127,32 @@ public class Salamcity1 {
 // }
 
 // Q18. Find factorial of a number.
-int n=sc.nextInt();
-int fact=1;
-while (n>00) {
-    fact=fact*n;
-    n--;
-}
-System.out.println(fact);
+// int n=sc.nextInt();
+// int fact=1;
+// while (n>00) {
+//     fact=fact*n;
+//     n--;
+// }
+// System.out.println(fact);
 // Q19. Reverse a given number.
+// int n=123;
+// int rev=0;
+//  while (n>0) {
+//     int rem=n%10;
+//     rev=rev*10+rem;
+//     n=n/10;
+//  }
+//  System.out.println(rev);
+
 // Q20. Count the number of digits in a number.
+int n=123;
+int count=0;
+while (n>0) {
+    int rem=n%10;
+  count++;
+    n=n/10;
+}
+System.out.println("the count of total no. is "+count);
 
 
 
