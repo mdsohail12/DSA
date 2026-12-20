@@ -88,12 +88,19 @@ public class Salamcity1 {
         //     System.out.println("b is big");
         // }else System.out.println("c is big");
 
-// Q12. Check if a person is eligible to vote.
-int person=sc.nextInt();
-if(person>=18){
-    System.out.println("the person eligible to vote");
-}else System.out.println("not eligible");
+// // Q12. Check if a person is eligible to vote.
+// int person=sc.nextInt();
+// if(person>=18){
+//     System.out.println("the person eligible to vote");
+// }else System.out.println("not eligible");
+
 // Q13. Check whether a year is a leap year or not.
+int year= sc.nextInt();
+if(year%400==0 || (year % 4 == 0 && year % 100 != 0)){
+                System.out.println("year is a leap year");
+            }else
+                System.out.println("not a leap year");
+
 // 4. Loops
 // Q14. Print numbers from 1 to 10.
 // Q15. Print numbers from 10 to 1.
