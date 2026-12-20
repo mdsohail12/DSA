@@ -79,15 +79,20 @@ public class Salamcity1 {
         // else System.out.println("both are equal");
 
 // Q11. Find the largest among three numbers.
-        int a=sc.nextInt();
-        int b=sc.nextInt();
-        int c=sc.nextInt();
-        if(a>=b && a>=c){
-            System.out.println("a is big");
-        }else if(b>=a && b>=c){
-            System.out.println("b is big");
-        }else System.out.println("c is big");
+        // int a=sc.nextInt();
+        // int b=sc.nextInt();
+        // int c=sc.nextInt();
+        // if(a>=b && a>=c){
+        //     System.out.println("a is big");
+        // }else if(b>=a && b>=c){
+        //     System.out.println("b is big");
+        // }else System.out.println("c is big");
+
 // Q12. Check if a person is eligible to vote.
+int person=sc.nextInt();
+if(person>=18){
+    System.out.println("the person eligible to vote");
+}else System.out.println("not eligible");
 // Q13. Check whether a year is a leap year or not.
 // 4. Loops
 // Q14. Print numbers from 1 to 10.
