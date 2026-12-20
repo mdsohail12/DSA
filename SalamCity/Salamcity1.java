@@ -2,6 +2,8 @@ package SalamCity;
 
 import java.util.Scanner;
 
+import Dubai.firstoccurance;
+
 public class Salamcity1 {
     public static void main(String[] args) {
         Scanner sc=new Scanner(System.in);
@@ -95,17 +97,38 @@ public class Salamcity1 {
 // }else System.out.println("not eligible");
 
 // Q13. Check whether a year is a leap year or not.
-int year= sc.nextInt();
-if(year%400==0 || (year % 4 == 0 && year % 100 != 0)){
-                System.out.println("year is a leap year");
-            }else
-                System.out.println("not a leap year");
+// int year= sc.nextInt();
+// if(year%400==0 || (year % 4 == 0 && year % 100 != 0)){
+//                 System.out.println("year is a leap year");
+//             }else
+//                 System.out.println("not a leap year");
 
 // 4. Loops
 // Q14. Print numbers from 1 to 10.
+// int i=1;
+// while (i<=10) {
+//     System.out.println(i);
+//     i++;
+// }
 // Q15. Print numbers from 10 to 1.
+// int j=10;
+// while (j>=1) {
+//     System.out.println(j);
+//     j--;
+// }
 // Q16. Find the sum of first N natural numbers.
+
 // Q17. Print multiplication table of a number.
+int multiplication=sc.nextInt();
+int total=0;
+for (int i = 1; i <= 10; i++){
+    total=multiplication*i; 
+     System.out.println(multiplication+"*"+i+"="+total); 
+}
+   
+
+
+
 // Q18. Find factorial of a number.
 // Q19. Reverse a given number.
 // Q20. Count the number of digits in a number.
