@@ -119,17 +119,21 @@ public class Salamcity1 {
 // Q16. Find the sum of first N natural numbers.
 
 // Q17. Print multiplication table of a number.
-int multiplication=sc.nextInt();
-int total=0;
-for (int i = 1; i <= 10; i++){
-    total=multiplication*i; 
-     System.out.println(multiplication+"*"+i+"="+total); 
-}
-   
-
-
+// int multiplication=sc.nextInt();
+// int total=0;
+// for (int i = 1; i <= 10; i++){
+//     total=multiplication*i; 
+//      System.out.println(multiplication+"*"+i+"="+total); 
+// }
 
 // Q18. Find factorial of a number.
+int n=sc.nextInt();
+int fact=1;
+while (n>00) {
+    fact=fact*n;
+    n--;
+}
+System.out.println(fact);
 // Q19. Reverse a given number.
 // Q20. Count the number of digits in a number.
 
