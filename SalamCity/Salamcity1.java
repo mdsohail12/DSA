@@ -156,29 +156,49 @@ public class Salamcity1 {
 
 // 5. Prime Numbers
 // Q21. Check whether a number is prime or not.
-int num=sc.nextInt();
-int count=0;
-for(int i=1;i<=num;i++){
-        if(num%i==0){
-                count++;
-        }
-}
-if(count==2){
-        System.out.println("number is prime");
-}else System.out.println("number is not prime");
+// int num=sc.nextInt();
+// int count=0;
+// for(int i=1;i<=num;i++){
+//         if(num%i==0){
+//                 count++;
+//                 System.out.println(i);
+//         }
+// }
+// if(count==2){
+//         System.out.println("number is prime");
+// }else System.out.println("number is not prime");
 // now we are using flag var we put flag=0 that means orime if flag=1 that means not prime
-int num1=13;
-int flag=0;
-for(int i=2;i<num1;i++){
-        if(num1%i==0){
-                flag=1;
-                break;
-        }
-}
- if(flag==0){
-                System.out.println("prime");
-        }else System.out.println("not prime");
+// int num1=13;
+// int flag=0;
+// for(int i=2;i<num1;i++){
+//         if(num1%i==0){
+//                 flag=1;
+//                 break;
+//         }
+// }
+//  if(flag==0){
+//                 System.out.println("prime");
+//         }else System.out.println("not prime");
+
 // Q22. Print all prime numbers from 1 to 100.
+int n=sc.nextInt();
+for(int num = 2; num <= n; num++) {
+
+    int count = 0;
+
+    for(int i = 1; i <= num; i++) {
+
+        if(num % i == 0) {
+            count++;
+        }
+    }
+
+    if(count == 2) {
+        System.out.println(num);
+    }
+}
+
+
 
 
 
