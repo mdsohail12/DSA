@@ -135,14 +135,14 @@ public class Salamcity1 {
 // }
 // System.out.println(fact);
 // Q19. Reverse a given number.
-int n=123;
-int rev=0;
- while (n>0) {
-    int rem=n%10;
-    rev=rev*10+rem;
-    n=n/10;
- }
- System.out.println(rev);
+// int n=123;
+// int rev=0;
+//  while (n>0) {
+//     int rem=n%10;
+//     rev=rev*10+rem;
+//     n=n/10;
+//  }
+//  System.out.println(rev);
 
 // Q20. Count the number of digits in a number.
 // int n=123;
@@ -153,6 +153,32 @@ int rev=0;
 //     n=n/10;
 // }
 // System.out.println("the count of total no. is "+count);
+
+// 5. Prime Numbers
+// Q21. Check whether a number is prime or not.
+int num=sc.nextInt();
+int count=0;
+for(int i=1;i<=num;i++){
+        if(num%i==0){
+                count++;
+        }
+}
+if(count==2){
+        System.out.println("number is prime");
+}else System.out.println("number is not prime");
+// now we are using flag var we put flag=0 that means orime if flag=1 that means not prime
+int num1=13;
+int flag=0;
+for(int i=2;i<num1;i++){
+        if(num1%i==0){
+                flag=1;
+                break;
+        }
+}
+ if(flag==0){
+                System.out.println("prime");
+        }else System.out.println("not prime");
+// Q22. Print all prime numbers from 1 to 100.
 
 
 
