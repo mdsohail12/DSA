@@ -212,34 +212,50 @@ public class Salamcity1 {
 //         System.out.println();
 // }
 
-// int n=4;
+// int n1=4;
 // for(int i=0;i<4;i++){
 //         // for space
 //         for(int j=0;j<i;j++){
 //                 System.out.print(" ");
 //         }
 //         // print star
-//         for(int j=n;j>i;j--){
+//         for(int j=n1;j>i;j--){
 //                 System.out.print("*");
                 
 //         }
 
 //         System.out.println();
 // }
+
+int n=4;
+for(int i=0;i<n;i++){
+        // for space
+        for(int j=n-1;j>i;j--){
+                System.out.print(" ");
+        }
+        // for star
+        for(int j=0;j<=i;j++){
+                System.out.print("*");
+        }
+        System.out.println();
+
+}
+
+
 // increasing order dimond star
-for(int i=0;i<=4;i++){
-        for(int j=0;j<i;j++){
-                System.out.print("*");
-        }
-        System.out.println();
-}
-// decreasing order
-for(int i=3;i>=1;i--){
-        for(int j=0;j<i;j++){
-                System.out.print("*");
-        }
-        System.out.println();
-}
+// for(int i=0;i<=4;i++){
+//         for(int j=0;j<i;j++){
+//                 System.out.print("*");
+//         }
+//         System.out.println();
+// }
+// // decreasing order
+// for(int i=3;i>=1;i--){
+//         for(int j=0;j<i;j++){
+//                 System.out.print("*");
+//         }
+//         System.out.println();
+// }
 
 
 
