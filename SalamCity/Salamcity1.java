@@ -227,19 +227,19 @@ public class Salamcity1 {
 //         System.out.println();
 // }
 
-int n=4;
-for(int i=0;i<n;i++){
-        // for space
-        for(int j=n-1;j>i;j--){
-                System.out.print(" ");
-        }
-        // for star
-        for(int j=0;j<=i;j++){
-                System.out.print("*");
-        }
-        System.out.println();
+// int n=4;
+// for(int i=0;i<n;i++){
+//         // for space
+//         for(int j=n-1;j>i;j--){
+//                 System.out.print(" ");
+//         }
+//         // for star
+//         for(int j=0;j<=i;j++){
+//                 System.out.print("*");
+//         }
+//         System.out.println();
 
-}
+// }
 
 
 // increasing order dimond star
@@ -256,6 +256,20 @@ for(int i=0;i<n;i++){
 //         }
 //         System.out.println();
 // }
+
+
+int n=4;
+for(int i=0;i<n;i++){
+        // for space
+        for(int j=0;j<i;j++){
+                System.out.print(" ");
+        }
+        // for star printss
+        for(int j=0;j<=i;j++){
+                System.out.print("*");
+        }
+        System.out.println();
+}
 
 
 
