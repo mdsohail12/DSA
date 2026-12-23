@@ -181,21 +181,28 @@ public class Salamcity1 {
 //         }else System.out.println("not prime");
 
 // Q22. Print all prime numbers from 1 to 100.
-int n=sc.nextInt();
-for(int num = 2; num <= n; num++) {
+// int n=sc.nextInt();
+// for(int num = 2; num <= n; num++) {
 
-    int count = 0;
+//     int count = 0;
 
-    for(int i = 1; i <= num; i++) {
+//     for(int i = 1; i <= num; i++) {
 
-        if(num % i == 0) {
-            count++;
+//         if(num % i == 0) {
+//             count++;
+//         }
+//     }
+
+//     if(count == 2) {
+//         System.out.println(num);
+//     }
+// }
+int n=4;
+for(int i=0;i<n;i++){
+        for(int j=0;j<=i;j++){
+                System.out.print("*");
         }
-    }
-
-    if(count == 2) {
-        System.out.println(num);
-    }
+        System.out.println();
 }
 
 
@@ -205,23 +212,7 @@ for(int num = 2; num <= n; num++) {
 
 
 
-
-
-
-
-
-
-
-
-
         sc.close();
-
-
-
-
-
-
-
 
     }
     
