@@ -258,18 +258,37 @@ public class Salamcity1 {
 // }
 
 
-int n=4;
-for(int i=0;i<n;i++){
-        // for space
-        for(int j=0;j<i;j++){
-                System.out.print(" ");
+// int n=4;
+// for(int i=0;i<n;i++){
+//         // for space
+//         for(int j=0;j<i;j++){
+//                 System.out.print(" ");
+//         }
+//         // for star printss
+//         for(int j=0;j<=i;j++){
+//                 System.out.print("*");
+//         }
+//         System.out.println();
+// }
+
+ int rows = 4;
+  int cols = 5;
+
+        for(int i = 0; i < rows; i++) {
+
+            for(int j = 0; j < cols; j++) {
+
+                if(i == 0 || i == rows-1 || j == 0 || j == cols-1) {
+                    System.out.print("* ");
+                }
+                else {
+                    System.out.print("  ");
+                }
+            }
+
+            System.out.println();
         }
-        // for star printss
-        for(int j=0;j<=i;j++){
-                System.out.print("*");
-        }
-        System.out.println();
-}
+    
 
 
 
