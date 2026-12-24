@@ -271,23 +271,66 @@ public class Salamcity1 {
 //         System.out.println();
 // }
 
- int rows = 4;
-  int cols = 5;
+//  int rows = 4;
+//   int cols = 5;
 
-        for(int i = 0; i < rows; i++) {
+//         for(int i = 0; i < rows; i++) {
 
-            for(int j = 0; j < cols; j++) {
+//             for(int j = 0; j < cols; j++) { 
 
-                if(i == 0 || i == rows-1 || j == 0 || j == cols-1) {
-                    System.out.print("* ");
-                }
-                else {
-                    System.out.print("  ");
-                }
-            }
+//                 if(i == 0 || i == rows-1 || j == 0 || j == cols-1) {
+//                     System.out.print("* ");
+//                 }
+//                 else {
+//                     System.out.print("  ");
+//                 }
+//             }
 
-            System.out.println();
-        }
+//             System.out.println();
+//         }
+
+
+int n = 4;
+
+for(int i = 1; i <= n; i++) {
+
+    // Left stars
+    for(int j = 1; j <= i; j++) {
+        System.out.print("* ");
+    }
+
+    // Middle spaces
+    for(int j = 1; j <= 2*(n-i); j++) {
+        System.out.print("  ");
+    }
+
+    // Right stars
+    for(int j = 1; j <= i; j++) {
+        System.out.print("* ");
+    }
+
+    System.out.println();
+}
+// Lower half
+for(int i = n; i >= 1; i--) {
+
+    // Left stars
+    for(int j = 1; j <= i; j++) {
+        System.out.print("* ");
+    }
+
+    // Middle spaces
+    for(int j = 1; j <= 2*(n-i); j++) {
+        System.out.print("  ");
+    }
+
+    // Right stars
+    for(int j = 1; j <= i; j++) {
+        System.out.print("* ");
+    }
+
+    System.out.println();
+}
     
 
 
