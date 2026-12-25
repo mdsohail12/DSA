@@ -341,17 +341,40 @@ public class Salamcity1 {
 // }
     
 // Count vowels in a string.
+// String str="sohail";
+// int countVowel=0;
+// for(int i=0;i<=str.length()-1;i++){
+//     if(str.charAt(i)=='a' || str.charAt(i)=='e' || str.charAt(i)=='i' || str.charAt(i)=='o'|| str.charAt(i)=='u'){
+//         countVowel++;
+//         System.out.println(str.charAt(i));
+
+//     }
+
+// }
+//     System.out.println("the total vowe of this string "+countVowel);
+
+// Reverse a string.
 String str="sohail";
-int countVowel=0;
-for(int i=0;i<=str.length()-1;i++){
-    if(str.charAt(i)=='a' || str.charAt(i)=='e' || str.charAt(i)=='i' || str.charAt(i)=='o'|| str.charAt(i)=='u'){
-        countVowel++;
-        System.out.println(str.charAt(i));
-
-    }
-
+String rev="";
+// String original=str;
+for(int i=str.length()-1;i>=0;i--){
+    rev=rev+str.charAt(i);
 }
-    System.out.println("the total vowe of this string "+countVowel);
+System.out.println("Original: " + str);
+System.out.println("Reverse: " + rev);
+// String str="madam";
+// String rev="";
+// // String original=str;
+// for(int i=0;i<=str.length()-1;i++){
+//     rev=rev+str.charAt(i);
+// }
+// if(str.equals(rev)){
+//     System.out.println("The String is palindrome");
+// }
+// else {
+//     System.out.println("Not palindrome");
+
+
 
 
 
