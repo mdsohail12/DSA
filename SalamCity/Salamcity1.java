@@ -354,14 +354,14 @@ public class Salamcity1 {
 //     System.out.println("the total vowe of this string "+countVowel);
 
 // Reverse a string.
-String str="sohail";
-String rev="";
-// String original=str;
-for(int i=str.length()-1;i>=0;i--){
-    rev=rev+str.charAt(i);
-}
-System.out.println("Original: " + str);
-System.out.println("Reverse: " + rev);
+// String str="sohail";
+// String rev="";
+// // String original=str;
+// for(int i=str.length()-1;i>=0;i--){
+//     rev=rev+str.charAt(i);
+// }
+// System.out.println("Original: " + str);
+// System.out.println("Reverse: " + rev);
 // String str="madam";
 // String rev="";
 // // String original=str;
@@ -373,6 +373,15 @@ System.out.println("Reverse: " + rev);
 // }
 // else {
 //     System.out.println("Not palindrome");
+
+
+// Q32. Convert a string to uppercase and lowercase.
+String str="madam";
+String str1="MADAM";
+System.out.println(str.toUpperCase());
+System.out.println(str1.toLowerCase());
+
+
 
 
 
