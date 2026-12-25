@@ -334,12 +334,25 @@ public class Salamcity1 {
 
 
 // Print each character of a string one by one.
-String str="Sohail";
+// String str="Sohail";
+// for(int i=0;i<=str.length()-1;i++){
+//     System.out.println(str.charAt(i));
+
+// }
+    
+// Count vowels in a string.
+String str="sohail";
+int countVowel=0;
 for(int i=0;i<=str.length()-1;i++){
-    System.out.println(str.charAt(i));
+    if(str.charAt(i)=='a' || str.charAt(i)=='e' || str.charAt(i)=='i' || str.charAt(i)=='o'|| str.charAt(i)=='u'){
+        countVowel++;
+        System.out.println(str.charAt(i));
+
+    }
 
 }
-    
+    System.out.println("the total vowe of this string "+countVowel);
+
 
 
 
