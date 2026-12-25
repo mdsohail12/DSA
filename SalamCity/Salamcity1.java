@@ -290,46 +290,54 @@ public class Salamcity1 {
 //         }
 
 
-int n = 4;
+// int n = 4;
 
-for(int i = 1; i <= n; i++) {
+// for(int i = 1; i <= n; i++) {
 
-    // Left stars
-    for(int j = 1; j <= i; j++) {
-        System.out.print("* ");
-    }
+//     // Left stars
+//     for(int j = 1; j <= i; j++) {
+//         System.out.print("* ");
+//     }
 
-    // Middle spaces
-    for(int j = 1; j <= 2*(n-i); j++) {
-        System.out.print("  ");
-    }
+//     // Middle spaces
+//     for(int j = 1; j <= 2*(n-i); j++) {
+//         System.out.print("  ");
+//     }
 
-    // Right stars
-    for(int j = 1; j <= i; j++) {
-        System.out.print("* ");
-    }
+//     // Right stars
+//     for(int j = 1; j <= i; j++) {
+//         System.out.print("* ");
+//     }
 
-    System.out.println();
-}
-// Lower half
-for(int i = n; i >= 1; i--) {
+//     System.out.println();
+// }
+// // Lower half
+// for(int i = n; i >= 1; i--) {
 
-    // Left stars
-    for(int j = 1; j <= i; j++) {
-        System.out.print("* ");
-    }
+//     // Left stars
+//     for(int j = 1; j <= i; j++) {
+//         System.out.print("* ");
+//     }
 
-    // Middle spaces
-    for(int j = 1; j <= 2*(n-i); j++) {
-        System.out.print("  ");
-    }
+//     // Middle spaces
+//     for(int j = 1; j <= 2*(n-i); j++) {
+//         System.out.print("  ");
+//     }
 
-    // Right stars
-    for(int j = 1; j <= i; j++) {
-        System.out.print("* ");
-    }
+//     // Right stars
+//     for(int j = 1; j <= i; j++) {
+//         System.out.print("* ");
+//     }
 
-    System.out.println();
+//     System.out.println();
+// }
+
+
+// Print each character of a string one by one.
+String str="Sohail";
+for(int i=0;i<=str.length()-1;i++){
+    System.out.println(str.charAt(i));
+
 }
     
 
