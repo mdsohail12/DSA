@@ -376,10 +376,23 @@ public class Salamcity1 {
 
 
 // Q32. Convert a string to uppercase and lowercase.
-String str="madam";
-String str1="MADAM";
-System.out.println(str.toUpperCase());
-System.out.println(str1.toLowerCase());
+// String str="madam";
+// String str1="MADAM";
+// System.out.println(str.toUpperCase());
+// System.out.println(str1.toLowerCase());
+
+//  Find the sum of first N natural numbers.
+// int n=sc.nextInt();
+// for(int i = 1; i <= n; i++){
+//     // work
+
+// }
+int n1 = 5;
+int sum = n1 * (n1 + 1) / 2;
+System.out.println(sum);
+// Find factorial of a number.
+// Q19. Reverse a given number.
+// Q20. Count the number of digits in a number.
 
 
 
