@@ -382,19 +382,26 @@ public class Salamcity1 {
 // System.out.println(str1.toLowerCase());
 
 //  Find the sum of first N natural numbers.
-int n=sc.nextInt();
-int sum=0;
-for(int i = 1; i <= n; i++){
-    // work
-    sum=sum+i;
-    System.out.println(sum);
-}
-    System.out.println(sum+" the total 1st n natural number is ");
+// int n=sc.nextInt();
+// int sum=0;
+// for(int i = 1; i <= n; i++){
+//     // work
+//     sum=sum+i;
+//     System.out.println(sum);
+// }
+//     System.out.println(sum+" the total 1st n natural number is ");
 
 // int n1 = 5;
 // int sum = n1 * (n1 + 1) / 2;
 // System.out.println(sum);
 // Find factorial of a number.
+int n=sc.nextInt();
+int fact=1;
+while (n!=0) {
+       fact=fact*n;
+        n--;
+}
+System.out.println(fact);
 // Q19. Reverse a given number.
 // Q20. Count the number of digits in a number.
 
