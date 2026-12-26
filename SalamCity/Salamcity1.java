@@ -395,14 +395,23 @@ public class Salamcity1 {
 // int sum = n1 * (n1 + 1) / 2;
 // System.out.println(sum);
 // Find factorial of a number.
-int n=sc.nextInt();
-int fact=1;
-while (n!=0) {
-       fact=fact*n;
-        n--;
-}
-System.out.println(fact);
+// int n=sc.nextInt();
+// int fact=1;
+// while (n!=0) {
+//        fact=fact*n;
+//         n--;
+// }
+// System.out.println(fact);
 // Q19. Reverse a given number.
+int n=123;
+int rev=0;
+while (n!=0) {
+       rev = rev * 10 + n % 10;
+//        System.out.print(rev);
+
+        n=n/10;
+}
+System.out.println(rev);
 // Q20. Count the number of digits in a number.
 
 
