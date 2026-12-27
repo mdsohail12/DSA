@@ -461,17 +461,17 @@ public class Salamcity1 {
 // System.out.println("the total count of odd is "+count);
 // Output: 4
 
-// Write a Java program to find the largest digit in a given number.
-int n=58321;
-int min=Integer.MAX_VALUE;
-while (n!=0) {
-        int rem=n%10;
-        if(rem<min){
-                min=rem;
-        }
-        n/=10;
-}
-System.out.println(min);
+// Write a Java program to find the largest digit and smallest in a given number.
+// int n=58321;
+// int min=Integer.MAX_VALUE;
+// while (n!=0) {
+//         int rem=n%10;
+//         if(rem<min){
+//                 min=rem;
+//         }
+//         n/=10;
+// }
+// System.out.println(min);
 // Output: 8
 
 
@@ -487,6 +487,19 @@ System.out.println(min);
 // }
 // System.out.println(max);
 // // Output: 8
+
+
+// Count how many times a digit occurs
+// Find how many times digit 3 occurs.
+int n= 1223334444;
+int count=0;
+while (n!=0) {
+        int rem=n%10;
+        if(rem==3){
+                count++;
+        }
+        n/=10;
+} System.out.println("3 occurs total time is "+count);
 
 
 
