@@ -514,16 +514,50 @@ public class Salamcity1 {
 // }else System.out.println("not palindrome");
 
 // Find the sum of even digits
-int n=123456;
-int sum=0;
+// int n=123456;
+// int sum=0;
+// while (n!=0) {
+//         int rem=n%10;
+//         if(rem%2==0){
+//                 sum=rem+sum;
+//         }
+//         n/=10;
+// } System.out.println("sum of even no. is "+sum);
+// Output: 12
+
+// int n=1234567;
+// int sum=0;
+// while (n!=0) {
+//         int rem=n%10;
+//         if(rem%2!=0){
+//                 sum=sum+rem;
+//         }n/=10;
+// }
+// System.out.println("the total odd is "+sum);
+// Count zeros in a number
+// int n = 10203040;
+// int count=0;
+// while (n!=0) {
+//         int rem=n%10;
+//         if(rem==0){
+//                 count++;
+//         }
+//         n/=10;
+// }
+// System.out.println("the total zeros is "+count);
+
+// Expected output: 4
+
+// Multiply all digits of a number
+int  n = 1234;
+int sum=1;
 while (n!=0) {
         int rem=n%10;
-        if(rem%2==0){
-                sum=rem+sum;
-        }
+        sum=sum*rem;
         n/=10;
-} System.out.println("sum of even no. is "+sum);
-// Output: 12
+
+}
+System.out.println(sum);
 
 
 
