@@ -436,17 +436,30 @@ public class Salamcity1 {
 // System.out.println("sum of all no."+sum);
 
 // Count how many even digits are present in a given number.
-int n= 123456;
+// int n= 123456;
+// int count=0;
+// while (n!=0) {
+//         int rem=n%10;
+//         if(rem%2==0){
+//                 count++;
+//         }
+//         n/=10;
+// }
+// System.out.println("the total even no. is "+count);
+// Output: 3
+
+// Count the number of odd digits in a given number.
+int n= 1234567;
 int count=0;
 while (n!=0) {
         int rem=n%10;
-        if(rem%2==0){
+        if(rem%2!=0){
                 count++;
         }
         n/=10;
 }
-System.out.println("the total even no. is "+count);
-// Output: 3
+System.out.println("the total count of odd is "+count);
+// Output: 4
 
 
 
