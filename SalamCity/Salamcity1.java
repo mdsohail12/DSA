@@ -362,6 +362,8 @@ public class Salamcity1 {
 // }
 // System.out.println("Original: " + str);
 // System.out.println("Reverse: " + rev);
+
+//check palindrom number
 // String str="madam";
 // String rev="";
 // // String original=str;
@@ -403,16 +405,35 @@ public class Salamcity1 {
 // }
 // System.out.println(fact);
 // Q19. Reverse a given number.
-int n=123;
-int rev=0;
-while (n!=0) {
-       rev = rev * 10 + n % 10;
-//        System.out.print(rev);
+// int n=123;
+// int rev=0;
+// while (n!=0) {
+//        rev = rev * 10 + n % 10;
+// //        System.out.print(rev);
 
-        n=n/10;
-}
-System.out.println(rev);
+//         n=n/10;
+// }
+// System.out.println(rev);
+
+
 // Q20. Count the number of digits in a number.
+// int n = 123;
+// int count = 0;
+// while (n != 0) {
+//     count++;
+//     n = n / 10;
+// }
+// System.out.println(count);
+
+// Write a Java program to find the sum of all digits of a given number.
+int n=1234;
+int sum=0;
+while (n!=0) {
+        int rem=n%10;
+        sum=sum+rem;
+        n/=10;
+}
+System.out.println("sum of all no."+sum);
 
 
 
