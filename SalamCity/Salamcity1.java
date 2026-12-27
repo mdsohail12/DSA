@@ -449,17 +449,44 @@ public class Salamcity1 {
 // Output: 3
 
 // Count the number of odd digits in a given number.
-int n= 1234567;
-int count=0;
+// int n= 1234567;
+// int count=0;
+// while (n!=0) {
+//         int rem=n%10;
+//         if(rem%2!=0){
+//                 count++;
+//         }
+//         n/=10;
+// }
+// System.out.println("the total count of odd is "+count);
+// Output: 4
+
+// Write a Java program to find the largest digit in a given number.
+int n=58321;
+int min=Integer.MAX_VALUE;
 while (n!=0) {
         int rem=n%10;
-        if(rem%2!=0){
-                count++;
+        if(rem<min){
+                min=rem;
         }
         n/=10;
 }
-System.out.println("the total count of odd is "+count);
-// Output: 4
+System.out.println(min);
+// Output: 8
+
+
+// int n=58321;
+// // int max=Integer.MAX_VALUE;
+// int max=Integer.MIN_VALUE;
+// while (n!=0) {
+//         int rem=n%10;
+//         if(rem>max){
+//                 max=rem;
+//         }
+//         n/=10;
+// }
+// System.out.println(max);
+// // Output: 8
 
 
 
