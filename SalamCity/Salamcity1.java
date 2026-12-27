@@ -491,15 +491,39 @@ public class Salamcity1 {
 
 // Count how many times a digit occurs
 // Find how many times digit 3 occurs.
-int n= 1223334444;
-int count=0;
+// int n= 1223334444;
+// int count=0;
+// while (n!=0) {
+//         int rem=n%10;
+//         if(rem==3){
+//                 count++;
+//         }
+//         n/=10;
+// } System.out.println("3 occurs total time is "+count);
+
+// check palindrom
+// int n=121;
+// int original=n;
+// int rev=0;
+// while (n!=0) {
+//         rev=rev*10+n%10;
+//         n/=10;
+// }
+// if(original==rev){
+//         System.out.println("the no. is palindrom"+original);
+// }else System.out.println("not palindrome");
+
+// Find the sum of even digits
+int n=123456;
+int sum=0;
 while (n!=0) {
         int rem=n%10;
-        if(rem==3){
-                count++;
+        if(rem%2==0){
+                sum=rem+sum;
         }
         n/=10;
-} System.out.println("3 occurs total time is "+count);
+} System.out.println("sum of even no. is "+sum);
+// Output: 12
 
 
 
