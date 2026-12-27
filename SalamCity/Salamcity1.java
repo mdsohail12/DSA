@@ -426,14 +426,27 @@ public class Salamcity1 {
 // System.out.println(count);
 
 // Write a Java program to find the sum of all digits of a given number.
-int n=1234;
-int sum=0;
+// int n=1234;
+// int sum=0;
+// while (n!=0) {
+//         int rem=n%10;
+//         sum=sum+rem;
+//         n/=10;
+// }
+// System.out.println("sum of all no."+sum);
+
+// Count how many even digits are present in a given number.
+int n= 123456;
+int count=0;
 while (n!=0) {
         int rem=n%10;
-        sum=sum+rem;
+        if(rem%2==0){
+                count++;
+        }
         n/=10;
 }
-System.out.println("sum of all no."+sum);
+System.out.println("the total even no. is "+count);
+// Output: 3
 
 
 
