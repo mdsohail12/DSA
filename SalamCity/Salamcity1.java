@@ -549,15 +549,42 @@ public class Salamcity1 {
 // Expected output: 4
 
 // Multiply all digits of a number
-int  n = 1234;
-int sum=1;
-while (n!=0) {
-        int rem=n%10;
-        sum=sum*rem;
-        n/=10;
+// int  n = 1234;
+// int sum=1;
+// while (n!=0) {
+//         int rem=n%10;
+//         sum=sum*rem;
+//         n/=10;
 
+// }
+// System.out.println(sum);
+
+// Next question: Find the first digit of a number
+int n = 150;
+// int n = 58321;
+// int lastDigit=0;
+while (n>=10) {
+        n=n/10;
 }
-System.out.println(sum);
+System.out.println(n);
+
+// Expected output: 5
+
+// int n=1234;
+// int tempt=0;
+// while (n!=0) {
+//         int rem=n%10;
+//         tempt=rem;
+//         n/=10;
+// }
+// System.out.println(tempt);
+
+// int n=1234;
+// int rem=n%10;
+// System.out.println(rem);
+// while (n>=10) {
+        
+// }
 
 
 
