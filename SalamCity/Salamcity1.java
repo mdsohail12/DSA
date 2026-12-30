@@ -560,13 +560,13 @@ public class Salamcity1 {
 // System.out.println(sum);
 
 // Next question: Find the first digit of a number
-int n = 150;
+// int n = 150;
 // int n = 58321;
 // int lastDigit=0;
-while (n>=10) {
-        n=n/10;
-}
-System.out.println(n);
+// while (n>=10) {
+//         n=n/10;
+// }
+// System.out.println(n);
 
 // Expected output: 5
 
@@ -585,6 +585,15 @@ System.out.println(n);
 // while (n>=10) {
         
 // }
+
+int n=23448;
+int last =n%10;
+ while (n>=10) {
+        n=n/10;
+ }
+ int first=n;
+ int sum=first+last;
+ System.out.println(sum);
 
 
 
