@@ -592,8 +592,17 @@ int last =n%10;
         n=n/10;
  }
  int first=n;
- int sum=first+last;
+ int sum=last-first;
  System.out.println(sum);
+
+// int n=23448;
+// int last =n%10;
+//  while (n>=10) {
+//         n=n/10;
+//  }
+//  int first=n;
+//  int sum=first+last;
+//  System.out.println(sum);
 
 
 
